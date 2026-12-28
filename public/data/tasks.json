@@ -1,0 +1,94 @@
+
+[
+  {
+    "id": 1,
+    "title": "Complete coursework",
+    "description": "Finish the current university assignment.",
+    "status": "In Progress",
+    "priority": "High",
+    "dueDate": "2027-01-03",
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": 2,
+    "title": "Study React",
+    "description": "Learn React components and hooks.",
+    "status": "Pending",
+    "priority": "High",
+    "dueDate": "2027-01-05",
+    "createdAt": "2026-12-21"
+  },
+  {
+    "id": 3,
+    "title": "Revise Java",
+    "description": "Practise object oriented programming.",
+    "status": "Completed",
+    "priority": "Medium",
+    "dueDate": "2027-01-02",
+    "createdAt": "2026-12-18"
+  },
+  {
+    "id": 4,
+    "title": "Update portfolio",
+    "description": "Improve my GitHub portfolio.",
+    "status": "Pending",
+    "priority": "Low",
+    "dueDate": "2027-01-07",
+    "createdAt": "2026-12-22"
+  },
+  {
+    "id": 5,
+    "title": "Prepare project evidence",
+    "description": "Capture coursework screenshots.",
+    "status": "In Progress",
+    "priority": "Medium",
+    "dueDate": "2027-01-06",
+    "createdAt": "2026-12-23"
+  },
+  {
+    "id": 6,
+    "title": "Practise Python",
+    "description": "Complete Python programming exercises.",
+    "status": "Pending",
+    "priority": "Low",
+    "dueDate": "2027-01-10",
+    "createdAt": "2026-12-24"
+  },
+  {
+    "id": 7,
+    "title": "Read machine learning notes",
+    "description": "Revise machine learning concepts.",
+    "status": "Completed",
+    "priority": "Medium",
+    "dueDate": "2027-01-01",
+    "createdAt": "2026-12-17"
+  },
+  {
+    "id": 8,
+    "title": "Plan weekly schedule",
+    "description": "Organise upcoming study sessions.",
+    "status": "Pending",
+    "priority": "High",
+    "dueDate": "2027-01-02",
+    "createdAt": "2026-12-26"
+  },
+  {
+    "id": 9,
+    "title": "Review documentation",
+    "description": "Review project documentation.",
+    "status": "In Progress",
+    "priority": "Low",
+    "dueDate": "2027-01-04",
+    "createdAt": "2026-12-24"
+  },
+  {
+    "id": 10,
+    "title": "Test application",
+    "description": "Test mobile and desktop layouts.",
+    "status": "Pending",
+    "priority": "Medium",
+    "dueDate": "2027-01-08",
+    "createdAt": "2026-12-26"
+  }
+]
+
