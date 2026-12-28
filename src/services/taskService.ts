@@ -5,10 +5,8 @@ export async function getTasks(): Promise<Task[]> {
   const response = await fetch('/data/tasks.json')
 
   if (!response.ok) {
-    throw new Error('Unable to load tasks')
+    throw new Error('Failed to load tasks')
   }
 
-  const tasks: Task[] = await response.json()
-
-  return tasks
+  return response.json() as Promise<Task[]>
 }
