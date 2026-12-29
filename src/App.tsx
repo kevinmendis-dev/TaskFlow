@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 import Dashboard from './pages/Dashboard'
 import NotFound from './pages/NotFound'
 import Login from './pages/Login'
+import Tasks from './pages/Tasks'
 import { useAuthStore } from './store/authStore'
 
 
@@ -22,6 +23,7 @@ function App() {
           <Route path="/login" element={<Login/>} />
           <Route element={<ProtectedRoute />}>
             <Route path="/" element={<Dashboard />} />
+            <Route path="/tasks" element={<Tasks />} />
           </Route> 
           <Route path="*" element={<NotFound />} />
         </Routes>
