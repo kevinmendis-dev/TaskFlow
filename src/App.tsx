@@ -1,5 +1,6 @@
 import { HashRouter,Navigate, Outlet, Route, Routes } from 'react-router-dom'
 import Navbar from './components/Navbar'
+import Calendar from './pages/Calendar'
 import Dashboard from './pages/Dashboard'
 import NotFound from './pages/NotFound'
 import Login from './pages/Login'
@@ -7,6 +8,7 @@ import TaskDetails from './pages/TaskDetails'
 import Tasks from './pages/Tasks'
 import { useAuthStore } from './store/authStore'
 import './App.css'
+
 
 
 
@@ -27,6 +29,7 @@ function App() {
             <Route path="/" element={<Dashboard />} />
             <Route path="/tasks" element={<Tasks />} />
             <Route path="/tasks/:id" element={<TaskDetails />} />
+            <Route path="/calendar" element={<Calendar />} />
           </Route> 
           <Route path="*" element={<NotFound />} />
         </Routes>
