@@ -6,6 +6,7 @@ import Login from './pages/Login'
 import TaskDetails from './pages/TaskDetails'
 import Tasks from './pages/Tasks'
 import { useAuthStore } from './store/authStore'
+import './App.css'
 
 
 
