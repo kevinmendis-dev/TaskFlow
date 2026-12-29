@@ -1,11 +1,23 @@
+import { HashRouter, Route, Routes } from 'react-router-dom'
+import Navbar from './components/Navbar'
+import Dashboard from './pages/Dashboard'
+import NotFound from './pages/NotFound'
+
 function App() {
   return (
-    <main>
-      <h1>TaskFlow</h1>
-      <p>Plan your work. Own your progress.</p>
-    </main>
+    <HashRouter>
+      <Navbar />
+      <main>
+        <Routes>
+          <Route path="/" element={<Dashboard />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </main>
+      <footer>
+        <p>TaskFlow</p>
+      </footer>
+    </HashRouter>
   )
 }
 
 export default App
-
