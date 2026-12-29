@@ -1,7 +1,17 @@
-import { HashRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter,Navigate, Outlet, Route, Routes } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Dashboard from './pages/Dashboard'
 import NotFound from './pages/NotFound'
+import Login from './pages/Login'
+import { useAuthStore } from './store/authStore'
+
+
+
+function ProtectedRoute() {
+  const token = useAuthStore((s) => s.token)
+  return token ? <Outlet /> : <Navigate to="/login" replace />
+}
+
 
 function App() {
   return (
@@ -9,7 +19,10 @@ function App() {
       <Navbar />
       <main>
         <Routes>
-          <Route path="/" element={<Dashboard />} />
+          <Route path="/login" element={<Login/>} />
+          <Route element={<ProtectedRoute />}>
+            <Route path="/" element={<Dashboard />} />
+          </Route> 
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
