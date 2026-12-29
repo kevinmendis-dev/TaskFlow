@@ -4,6 +4,7 @@ import type { Task, TaskStatus } from '../types/task'
 
 interface TaskState {
   tasks: Task[]
+  loaded: boolean
   setTasks: (tasks: Task[]) => void
   addTask: (task: Task) => void
   updateTask: (task: Task) => void
@@ -13,8 +14,9 @@ interface TaskState {
 
 export const useTaskStore = create<TaskState>((set) => ({
   tasks: [],
+  loaded: false,
 
-  setTasks: (tasks) => set({ tasks }),
+  setTasks: (tasks) => set({ tasks, loaded: true }),
 
   addTask: (task) =>
     set((state) => ({ tasks: [...state.tasks, task] })),

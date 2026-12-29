@@ -1,27 +1,19 @@
 
 import { useEffect, useState } from 'react'
 import { getTasks } from '../services/taskService'
-import type { Task } from '../types/task'
+import { useTaskStore } from '../store/taskStore'
+
 
 export function useTasks() {
-  const [tasks, setTasks] = useState<Task[]>([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
+  const { tasks, loaded, setTasks } = useTaskStore()
+  const [error, setError] = useState('')
 
   useEffect(() => {
-    async function loadTasks() {
-      try {
-        const data = await getTasks()
-        setTasks(data)
-      } catch {
-        setError('Unable to load tasks. Please try again.')
-      } finally {
-        setLoading(false)
-      }
-    }
+    if (loaded) return
+    getTasks()
+      .then(setTasks)
+      .catch(() => setError('Unable to load tasks. Please refresh and try again.'))
+  }, [loaded, setTasks])
 
-    loadTasks()
-  }, [])
-
-  return { tasks, loading, error }
+  return { tasks, loading: !loaded && !error, error }
 }
